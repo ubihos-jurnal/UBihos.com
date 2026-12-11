@@ -1,0 +1,16 @@
+{
+  "name": "UBIHOS — Jurnal Digital Cetakan Bermakna",
+  "short_name": "UBIHOS",
+  "description": "Jurnal Digital Cetakan Bermakna — Sistem Akademik, Presensi & Keuangan Sekolah Terpadu",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#022c22",
+  "theme_color": "#15803d",
+  "icons": [
+    {
+      "src": "logo-ubihos.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
